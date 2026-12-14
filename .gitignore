@@ -1,4 +1,8 @@
 node_modules
 dist
 candidate_deliverables
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
